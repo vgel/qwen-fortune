@@ -1,6 +1,6 @@
 # Vonnegut's story shapes in Qwen3.6-27B
 
-`fortune` experiment files for Vonnegut story shapes. We fit a mean-differences vector on children's stories, which can read and steer the protagonist's fortune in unseen stories and in Qwen agent coding sessions.
+`qwen-fortune` experiment files for Vonnegut story shapes. We fit a mean-differences vector on children's stories, which can read and steer the protagonist's fortune in unseen stories and in Qwen agent coding sessions.
 
 ![poster](figures/fortune.png)
 
