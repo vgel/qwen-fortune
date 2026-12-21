@@ -1,0 +1,36 @@
+[project]
+name = "fortune"
+version = "0.1.0"
+description = "Vonnegut's story shapes in Qwen3.6-27B: one vector from children's stories reads and steers fortune, in stories and in Qwen's coding sessions."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.5",
+    "scikit-learn>=1.6",
+    "safetensors>=0.8",
+]
+
+[dependency-groups]
+gpu = [
+    "torch==2.11.0",
+    "transformers==5.23.0",
+    "accelerate>=1.16",
+]
+plot = [
+    "matplotlib>=3.11.2",
+    "pillow>=13",
+]
+dev = ["ruff", "modal"]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.ruff]
+line-length = 120
